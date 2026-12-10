@@ -2,6 +2,7 @@
 title: "TeqCMS — websites maintained by an AI agent"
 description: "A CMS for product sites and documentation maintained by an AI agent. One Markdown source for agents and people; content, translations, and design in Git."
 date: 2026-09-30
+updated: 2026-12-10
 ---
 
 <div class="hero">
@@ -44,7 +45,8 @@ date: 2026-09-30
 
 <section class="proof-block">
 <h2>Real websites. Code you can inspect.</h2>
-<p>I use TeqCMS for this site and these projects:</p>
+<p>At <a href="https://nf.cms.teqfw.com/">nf.cms.teqfw.com</a>, an owner evolves a website through conversations with an external AI agent. Explore the live site, its <a href="https://github.com/flancer64/site-cms-promo-nf">application source</a>, and <a href="https://nf.cms.teqfw.com/in-practice">concrete examples</a>.</p>
+<p>I also use TeqCMS for this site and these projects:</p>
 <div class="card-grid">
 <div class="card"><h3><a href="https://teqfw.com/">teqfw.com</a></h3><p>The TeqFW framework website: product introduction and documentation.</p><a href="https://github.com/flancer32/site-teqfw">TeqFW site code →</a></div>
 <div class="card"><h3><a href="https://wiredgeese.com/">wiredgeese.com</a></h3><p>My engineering practice: projects, writing, and collaboration.</p><a href="https://github.com/flancer32/site_wg">Wired Geese site code →</a></div>
@@ -55,5 +57,5 @@ date: 2026-09-30
 <section class="support-panel">
 <h2>Build your site with me.</h2>
 <p>I'm Alex Gusev, the author of TeqCMS. I'm open to collaboration: setup, content migration, an agent workflow, or ongoing support. Scope and cost depend on your project and are agreed before work starts.</p>
-<div class="actions"><a class="btn" href="/en/contacts">Discuss your project →</a><a href="/en/subscription">Collaboration and support</a></div>
+<div class="actions"><a class="btn" href="/en/contacts">Discuss your project →</a><a href="https://nf.cms.teqfw.com/get-started">Paid website setup →</a><a href="/en/subscription">Collaboration and support</a></div>
 </section>

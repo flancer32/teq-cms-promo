@@ -2,6 +2,7 @@
 title: "Implementation and consulting — Alex Gusev / TeqCMS"
 description: "Get help directly from the creator of TeqCMS: architecture review, setup, migration, multilingual content workflows, and ongoing support."
 date: 2026-09-30
+updated: 2026-12-10
 ---
 
 # Build your site with help from its CMS author
@@ -26,6 +27,8 @@ I can help you decide whether TeqCMS fits your project, then turn that decision 
 Tell me what your site does, which languages you need, where it runs, and what is slowing you down. A link to your current site or repository helps. I’ll discuss the scope and fee with you before paid work begins.
 
 I offer one-off help and [ongoing support](/en/subscription). I’m open to collaboration; cost depends on scope, complexity, and the work format and is agreed before we start.
+
+For website setup, you can also review the separate [paid setup offer](https://nf.cms.teqfw.com/get-started). Consulting, content migration, and other work can still be discussed and scoped individually.
 
 ## When to get in touch
 

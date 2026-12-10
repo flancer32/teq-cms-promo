@@ -2,6 +2,7 @@
 title: "TeqCMS — сайт под управлением ИИ-агента"
 description: "CMS для промосайтов и документации под управлением агента. Один Markdown-источник для людей и агентов; контент, переводы и оформление в Git."
 date: 2026-09-30
+updated: 2026-12-10
 ---
 
 <div class="hero">
@@ -44,7 +45,8 @@ date: 2026-09-30
 
 <section class="proof-block">
 <h2>Рабочие сайты. Открытый код.</h2>
-<p>Я использую TeqCMS для этого сайта и следующих проектов:</p>
+<p>На <a href="https://nf.cms.teqfw.com/">nf.cms.teqfw.com</a> владелец развивает сайт в диалоге с внешним ИИ-агентом. Можно посмотреть сам сайт, <a href="https://github.com/flancer64/site-cms-promo-nf">исходный код приложения</a> и <a href="https://nf.cms.teqfw.com/in-practice">конкретные примеры работы</a>.</p>
+<p>Я также использую TeqCMS для этого сайта и следующих проектов:</p>
 <div class="card-grid">
 <div class="card"><h3><a href="https://teqfw.com/">teqfw.com</a></h3><p>Сайт фреймворка TeqFW: представление продукта и документация.</p><a href="https://github.com/flancer32/site-teqfw">Код сайта TeqFW →</a></div>
 <div class="card"><h3><a href="https://wiredgeese.com/">wiredgeese.com</a></h3><p>Моя инженерная практика: проекты, публикации и сотрудничество.</p><a href="https://github.com/flancer32/site_wg">Код сайта Wired Geese →</a></div>
@@ -55,5 +57,5 @@ date: 2026-09-30
 <section class="support-panel">
 <h2>Давайте сделаем ваш сайт.</h2>
 <p>Я Алекс Гусев, автор TeqCMS. Открыт к сотрудничеству: настройка, перенос контента, работа с агентом или постоянная поддержка. Объём и стоимость зависят от вашей задачи и согласуются до начала работы.</p>
-<div class="actions"><a class="btn" href="/ru/contacts">Обсудить проект →</a><a href="/ru/subscription">Сотрудничество и поддержка</a></div>
+<div class="actions"><a class="btn" href="/ru/contacts">Обсудить проект →</a><a href="https://nf.cms.teqfw.com/get-started">Платная настройка сайта →</a><a href="/ru/subscription">Сотрудничество и поддержка</a></div>
 </section>

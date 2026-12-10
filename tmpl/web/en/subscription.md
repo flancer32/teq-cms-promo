@@ -2,6 +2,7 @@
 title: "Collaboration and support — TeqCMS"
 description: "Work directly with the author on setup, migration, agent workflows, and ongoing support. Scope and cost are agreed for your project."
 date: 2026-09-30
+updated: 2026-12-10
 ---
 
 # Collaboration around your project
@@ -21,4 +22,6 @@ Cost depends on the volume and complexity of the work and the collaboration form
 
 TeqCMS itself is open source and free to use. Working with me is optional.
 
-<div class="actions"><a class="btn" href="/en/contacts">Discuss your project →</a><a class="btn btn-secondary" href="/en/docs/install">Start independently</a></div>
+Review the separate <a href="https://nf.cms.teqfw.com/get-started">paid website setup pilot offer</a>; check its current availability and terms on the commercial site. Other work can still be scoped individually.
+
+<div class="actions"><a class="btn" href="/en/contacts">Discuss your project →</a><a class="btn btn-secondary" href="/en/docs/install">Start independently</a><a href="https://nf.cms.teqfw.com/get-started">Paid website setup →</a></div>

@@ -1,13 +1,19 @@
 ---
 title: "Websites built with TeqCMS — TeqCMS"
-description: "Explore teqfw.com, wiredgeese.com, pde.network, and this promotional site: working examples built with TeqCMS."
+description: "Explore a website its owner evolves with an external AI agent, along with other real TeqCMS applications and links to public source where available."
 date: 2026-09-30
-updated: 2026-10-22
+updated: 2026-12-10
 ---
 
 # Websites built with TeqCMS
 
 I use TeqCMS for these websites. Open a site to see the result, and inspect the files in its application repository when the code is public.
+
+## nf.cms.teqfw.com — an owner evolving a site with an agent
+
+The owner changes the site through conversations with an external AI agent and reviews the prepared result. This demonstrates a website workflow, not an agent inside TeqCMS.
+
+[Visit the site](https://nf.cms.teqfw.com/) · [Inspect the application source](https://github.com/flancer64/site-cms-promo-nf) · [See concrete examples](https://nf.cms.teqfw.com/in-practice) · [Learn about paid website setup](https://nf.cms.teqfw.com/get-started)
 
 ## teqfw.com — a framework website
 
@@ -33,4 +39,4 @@ TeqCMS explained in English and Russian, with documentation and author contacts.
 
 [Visit cms.teqfw.com](https://cms.teqfw.com/en/index.html) · [Inspect the site code](https://github.com/flancer32/teq-cms-promo)
 
-[Start your own site](/en/docs/install) · [Read the CMS code](https://github.com/flancer32/teq-cms) · [Discuss implementation help](/en/contacts).
+[Start your own site](/en/docs/install) · [Read the CMS code](https://github.com/flancer32/teq-cms) · [Discuss implementation help](/en/contacts) · [Paid website setup](https://nf.cms.teqfw.com/get-started).
