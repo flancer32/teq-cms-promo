@@ -17,9 +17,12 @@ button,summary { font:inherit; }
 .locale-switcher { display:flex; gap:.1rem; }
 .locale-switcher a,.locale-switcher span { display:grid; place-items:center; min-inline-size:2.75rem; min-block-size:2.75rem; border-radius:.5rem; font-size:.8rem; font-weight:700; text-decoration:none; }
 .locale-switcher span { color:var(--ink); background:var(--wash); }
-.site-menu > summary { cursor:pointer; list-style:none; min-block-size:2.75rem; padding:.65rem .8rem; border:1px solid var(--line); border-radius:.6rem; font-size:.85rem; font-weight:650; }
+.site-menu > summary { display:flex; align-items:center; justify-content:center; cursor:pointer; list-style:none; inline-size:2.75rem; min-inline-size:2.75rem; block-size:2.75rem; padding:0; border:1px solid var(--line); border-radius:.6rem; font-size:.85rem; font-weight:650; }
 .site-menu > summary::-webkit-details-marker { display:none; }
-.menu-icon { font-size:1.4rem; line-height:1; }
+.menu-icon { display:grid; place-items:center; inline-size:100%; block-size:100%; font-size:1.4rem; line-height:1; }
+.menu-icon-open { display:none; font-size:1.8rem; }
+.site-menu[open] .menu-icon-closed { display:none; }
+.site-menu[open] .menu-icon-open { display:inline; }
 .menu-label { display:none; }
 
 .site-menu[open] > summary { background:var(--wash); }
@@ -33,7 +36,7 @@ button,summary { font:inherit; }
 .quick-links { display:none; }
 main { margin-block:1rem 2rem; padding:2.5rem clamp(1rem,3vw,2rem) 4rem; border:1px solid var(--line); border-radius:var(--radius); background:var(--paper); }
 .publication { max-inline-size:54rem; margin-inline:auto; }
-.publication:has(.hero) { max-inline-size:none; }
+.publication:has(.hero,.example-featured) { max-inline-size:none; }
 h1,h2,h3 { font-family:var(--font-head); font-weight:700; line-height:1.12; letter-spacing:-.035em; overflow-wrap:anywhere; }
 h1 { font-size:clamp(2.25rem,6vw,4.5rem); margin:0 0 1.25rem; max-inline-size:20ch; }
 h2 { font-size:clamp(1.75rem,3.5vw,2.6rem); margin-block:3rem 1rem; }
@@ -77,12 +80,28 @@ th { background:var(--wash); }
 .card p { color:var(--muted); }
 .card p:last-child { margin-block-end:0; }
 .card-tag { display:block; margin-block-end:1rem; color:var(--accent); font:.75rem/1.5 ui-monospace,monospace; }
+.example-featured { margin-block:2rem 3rem; padding:clamp(1rem,3vw,2rem); border:1px solid var(--line); border-radius:var(--radius); background:var(--wash); }
+.example-featured h2 { margin-block:0 1rem; }
+.example-featured-image,.example-card-image { display:block; overflow:hidden; border:1px solid var(--line); border-radius:var(--radius); background:var(--canvas); }
+.example-featured-image { margin-block:1.5rem; }
+.example-featured-image img { inline-size:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; }
+.example-grid { display:grid; grid-template-columns:minmax(0,1fr); gap:1.25rem; margin-block:1.5rem 2.5rem; }
+.example-card { min-inline-size:0; padding:1rem; border:1px solid var(--line); border-radius:var(--radius); background:#fff; }
+.example-card-image img { inline-size:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; }
+.example-card h3 { margin-block:.9rem .5rem; }
+.example-card p { color:var(--muted); }
+.example-card p:last-child { margin-block-end:0; }
 .workflow { padding:1.5rem; background:var(--wash); border-radius:var(--radius); }
 .workflow ol { padding-inline-start:1.5rem; }
 .workflow li { padding-inline-start:.5rem; margin-block:1.25rem; }
 .workflow li::marker { color:var(--accent); font-weight:700; }
 .proof-block { border-block:1px solid var(--line); padding-block:2.5rem; margin-block:1rem 3rem; }
 .proof-block h2 { margin-block-start:0; }
+.featured-demo { padding:clamp(1.25rem,3vw,2.5rem); background:var(--wash); border:1px solid var(--line); border-radius:var(--radius); }
+.featured-demo h2 { max-inline-size:22ch; }
+.featured-demo .actions { align-items:center; }
+.featured-demo .actions > a:not(.btn) { display:inline-flex; align-items:center; min-block-size:2.75rem; }
+.proof-block h2.proof-subheading { margin-block:2.5rem .5rem; font-size:1.15rem; letter-spacing:-.015em; }
 .support-panel { padding:1.5rem; background:linear-gradient(135deg,var(--deep),var(--accent-strong)); color:var(--on-dark); border-radius:var(--radius); }
 .support-panel h2 { margin-block-start:0; }
 .support-panel p { max-inline-size:56ch; }
@@ -105,6 +124,7 @@ th { background:var(--wash); }
 .footer-links a { display:inline-flex; align-items:center; min-block-size:2.75rem; }
 @media (max-width:24rem) { .brand { font-size:1.15rem; gap:.35rem; } .header-bar { gap:.35rem; } .site-menu > summary { padding:.65rem .5rem; } .author-block { flex-direction:column; } .author-text { margin-inline-start:0; margin-block-start:1rem; } }
 @media (min-width:40rem) { .container { inline-size:min(100% - 4rem,74rem); } .benefit-strip { grid-template-columns:repeat(3,minmax(0,1fr)); } .menu-panel { inset-inline-start:auto; inline-size:24rem; } .support-panel,.workflow { padding:2.5rem; } }
-@media (min-width:64rem) { .menu-icon { display:none; } .menu-label { display:inline; } main { padding-block-start:4rem; } .hero { grid-template-columns:1.15fr 1fr; gap:3.5rem; padding-block:1rem 3rem; } .quick-links { display:flex; gap:1.25rem; } .quick-links a { min-block-size:2.75rem; display:flex; align-items:center; font-size:.9rem; text-decoration:none; } .source-window { padding:1.5rem; } .content-section { padding-block:2rem 3rem; } }
+@media (min-width:48rem) { .example-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; } .example-card { padding:1.25rem; } }
+@media (min-width:64rem) { .menu-icon { flex:0 0 2.75rem; } main { padding-block-start:4rem; } .hero { grid-template-columns:1.15fr 1fr; gap:3.5rem; padding-block:1rem 3rem; } .quick-links { display:flex; gap:1.25rem; } .quick-links a { min-block-size:2.75rem; display:flex; align-items:center; font-size:.9rem; text-decoration:none; } .source-window { padding:1.5rem; } .content-section { padding-block:2rem 3rem; } }
 @media (prefers-reduced-motion:no-preference) { .btn { transition:background .15s ease; } }
 @media (forced-colors:active) { .btn,.source-window,.card,.support-panel { border:1px solid CanvasText; } }

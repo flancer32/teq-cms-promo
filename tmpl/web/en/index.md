@@ -44,8 +44,13 @@ updated: 2026-12-10
 </section>
 
 <section class="proof-block">
-<h2>Real websites. Code you can inspect.</h2>
-<p>At <a href="https://nf.cms.teqfw.com/">nf.cms.teqfw.com</a>, an owner evolves a website through conversations with an external AI agent. Explore the live site, its <a href="https://github.com/flancer64/site-cms-promo-nf">application source</a>, and <a href="https://nf.cms.teqfw.com/in-practice">concrete examples</a>.</p>
+<div class="featured-demo">
+<p class="eyebrow">TeqCMS in practice</p>
+<h2>A website shaped through conversations with an AI agent.</h2>
+<p>At <a href="https://nf.cms.teqfw.com/">nf.cms.teqfw.com</a>, the owner evolves a website by working through ideas and changes with an external AI agent.</p>
+<div class="actions"><a class="btn" href="https://nf.cms.teqfw.com/get-started">Get started with your website</a><a href="https://nf.cms.teqfw.com/">View the live site</a><a href="https://nf.cms.teqfw.com/in-practice">See it in practice</a><a href="https://github.com/flancer64/site-cms-promo-nf">Explore the application source</a></div>
+</div>
+<h2 class="proof-subheading">More sites built with TeqCMS</h2>
 <p>I also use TeqCMS for this site and these projects:</p>
 <div class="card-grid">
 <div class="card"><h3><a href="https://teqfw.com/">teqfw.com</a></h3><p>The TeqFW framework website: product introduction and documentation.</p><a href="https://github.com/flancer32/site-teqfw">TeqFW site code →</a></div>

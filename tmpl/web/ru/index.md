@@ -44,8 +44,13 @@ updated: 2026-12-10
 </section>
 
 <section class="proof-block">
-<h2>Рабочие сайты. Открытый код.</h2>
-<p>На <a href="https://nf.cms.teqfw.com/">nf.cms.teqfw.com</a> владелец развивает сайт в диалоге с внешним ИИ-агентом. Можно посмотреть сам сайт, <a href="https://github.com/flancer64/site-cms-promo-nf">исходный код приложения</a> и <a href="https://nf.cms.teqfw.com/in-practice">конкретные примеры работы</a>.</p>
+<div class="featured-demo">
+<p class="eyebrow">TeqCMS в работе</p>
+<h2>Сайт, который развивается в диалоге с ИИ-агентом.</h2>
+<p>На <a href="https://nf.cms.teqfw.com/">nf.cms.teqfw.com</a> владелец развивает сайт, обсуждая идеи и изменения с внешним ИИ-агентом.</p>
+<div class="actions"><a class="btn" href="https://nf.cms.teqfw.com/get-started">Начать работу над сайтом</a><a href="https://nf.cms.teqfw.com/">Открыть сайт</a><a href="https://nf.cms.teqfw.com/in-practice">Посмотреть на практике</a><a href="https://github.com/flancer64/site-cms-promo-nf">Исходный код приложения</a></div>
+</div>
+<h2 class="proof-subheading">Другие сайты на TeqCMS</h2>
 <p>Я также использую TeqCMS для этого сайта и следующих проектов:</p>
 <div class="card-grid">
 <div class="card"><h3><a href="https://teqfw.com/">teqfw.com</a></h3><p>Сайт фреймворка TeqFW: представление продукта и документация.</p><a href="https://github.com/flancer32/site-teqfw">Код сайта TeqFW →</a></div>
